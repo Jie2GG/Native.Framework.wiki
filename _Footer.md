@@ -4,3 +4,4 @@
 * [入口类函数](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/04.-入口类函数)
 * [状态类函数](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/05.-状态类函数)
 * [消息类函数](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/06.-消息类函数)
+* [扩展类函数](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/07.-扩展类函数)
