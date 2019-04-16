@@ -1,3 +1,4 @@
-	本文档将会带你认识并理解整套 "Native.SDK", 并介绍其自带的功能, 以及 "Native.SDK" 的	运作机制, 
-	来熟练掌握使用 "Native.SDK", 本文以 (酷Q Air + Native.SDK v2.7.0) 为示例, 演示如何快速开发一
-	个 "酷Q应用"
+## 说明
+Native.SDK 是一款提供给开发者使用的 **酷Q插件应用SDK** , 并且保持开源, 免费!<br/>
+本 Wiki 将描述如何使用 Native.SDK 进行: 安装、配置、开发、部署插件应用! <br/>
+对 Native.SDK 及 **本文** 有任何的建议还请进入我们的 **[QQ群](https://jq.qq.com/?_wv=1027&k=5InOEbB)** 详细讨论
