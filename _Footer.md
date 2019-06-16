@@ -1,8 +1,0 @@
-* [开发环境](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/01.-开发环境)
-* [设置酷Q](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/02.-设置酷Q)
-* [安装SDK](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/03.-安装SDK)
-* [入口类函数](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/04.-入口类函数)
-* [状态类函数](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/05.-状态类函数)
-* [消息类函数](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/06.-消息类函数)
-* [扩展类函数](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/07.-扩展类函数)
-* [部署 Native 应用](https://github.com/Jie2GG/Native.Cqp.Csharp/wiki/08.-部署-Native-应用)
