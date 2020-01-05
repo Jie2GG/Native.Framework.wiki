@@ -1,4 +1,13 @@
-## 说明
-Native.SDK 是一款提供给开发者使用的 **酷Q插件应用SDK** , 并且保持开源, 免费!<br/>
-本 Wiki 将描述如何使用 Native.SDK 进行: 安装、配置、开发、部署插件应用! <br/>
-对 Native.SDK 及 **本Wiki** 有任何的建议还请进入我们的 **[QQ群](https://jq.qq.com/?_wv=1027&k=5InOEbB)** 详细讨论
+## 欢迎使用 **Native.SDK** 参与酷Q应用开发!
+
+> 简介
+
+通过 **Native.SDK**, 开发者可以在 **酷Q** 中高效的开发稳定的应用，实现更多创新使用的功能. 同时 **Native.SDK** 支持应用 **[打包](https://docs.cqp.im/dev/v9/getting-started/#%E6%89%93%E5%8C%85%E5%BA%94%E7%94%A8)**
+
+> 建议
+
+在使用 **Native.SDK** 之前, 建议开发者先阅读以下规范文档, 以提高开发效率
+
+* [应用发布、使用规范](https://cqp.cc/t/38980)
+* [app.json](https://docs.cqp.im/dev/v9/app.json/)
+* [CQ码](https://docs.cqp.im/manual/cqcode/)
